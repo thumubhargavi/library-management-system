@@ -23,6 +23,11 @@ const userSchema = new mongoose.Schema(
       enum: ["member", "librarian"],
       default: "member",
     },
+    // Store refresh token to allow invalidation on logout
+    refreshToken: {
+      type: String,
+      default: null,
+    },
   },
   {
     timestamps: true,
