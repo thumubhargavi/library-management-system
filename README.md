@@ -248,20 +248,11 @@ This project can be deployed on **Render**, **Railway**, or **Cyclic**.
 
 ---
 
-## API Documentation
+## Live API
 
-Interactive Swagger docs are available at:
+Base URL: https://library-management-system-9a48.onrender.com
 
-```
-http://localhost:5000/api-docs
-```
-
-After deployment:
-
-```
-https://your-deployment-url.com/api-docs
-```
-
+Swagger Docs: https://library-management-system-9a48.onrender.com/api-docs
 ---
 
 ## Notes
